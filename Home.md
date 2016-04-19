@@ -1,5 +1,7 @@
 Welcome to the CMWiki-2 wiki!
-- 一個病機，一個issue，一個label
-- 一個症狀，一個issue，一個label
+- 一個病機，一個issue，一個label，黃色
+- 一個症狀，一個issue，一個label，紅色
 - 症狀和病機互相關聯
 - 用CMTheory-2內容當病機的reference
+- 一個藥物或方劑或治療方法，一個issue，一個label，綠色
+- 一個療效，一個issue，一個label，藍色
