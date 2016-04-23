@@ -7,6 +7,7 @@ Welcome to the CMWiki-2 wiki!
 - 一個藥物或藥對或方劑或治療方法，一個issue，一個label，綠色
  - 需標明劑量
  - 藥物或藥對為方劑的label
+ - 藥名+劑量+炮製
 - 一個療效，一個issue，一個label，藍色
  - 用CMTheory-2內容當療效的reference
 - 療效為藥物或方劑或治法的label，也為病機的內文子項和label
