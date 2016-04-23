@@ -5,4 +5,6 @@ Welcome to the CMWiki-2 wiki!
 - "因"的病機為"果"的label
 - 用CMTheory-2內容當病機的reference
 - 一個藥物或方劑或治療方法，一個issue，一個label，綠色
+ - 需標明劑量
 - 一個療效，一個issue，一個label，藍色
+- 療效為藥物或方劑或治法的label
