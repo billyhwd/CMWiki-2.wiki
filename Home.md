@@ -1,4 +1,5 @@
 Welcome to the CMWiki-2 wiki!
+- 先畫心智圖
 - 一個病機，一個issue，一個label，黃色
  - 用CMTheory-2內容當病機的reference
 - 一個症狀或徵象，一個issue，一個label，紅色
